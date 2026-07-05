@@ -1,0 +1,38 @@
+Job Title: Senior Python Developer
+Company: TechCorp Solutions
+Location: Remote / San Francisco, CA
+Employment Type: Full-time
+
+About the Role:
+We are seeking a talented Senior Python Developer to join our backend engineering team.
+You will build scalable microservices, APIs, and data pipelines to power our SaaS platform.
+
+Required Qualifications (Must Have):
+- 3+ years of professional Python development experience
+- Strong proficiency with Python 3.x and modern Python practices
+- Experience with Django or FastAPI web frameworks
+- Solid knowledge of PostgreSQL and SQL query optimization
+- Experience designing and consuming RESTful APIs
+- Proficiency with Git and collaborative development workflows
+- Understanding of software design patterns (MVC, Repository, etc.)
+- Experience writing unit tests with pytest
+
+Nice to Have:
+- AWS cloud services (EC2, S3, Lambda, RDS)
+- Docker and container orchestration (Kubernetes)
+- Redis or other caching technologies
+- Celery for task queues
+- Machine Learning / Data Science exposure (NumPy, Pandas, scikit-learn)
+- Experience with GraphQL
+- CI/CD pipeline setup (GitHub Actions, Jenkins)
+- Message queuing systems (Kafka, RabbitMQ)
+
+Responsibilities:
+- Design and implement robust backend services and APIs
+- Optimize database queries and improve system performance
+- Collaborate with frontend, data, and DevOps teams
+- Write technical documentation and conduct code reviews
+- Mentor junior developers
+
+Compensation: $120,000 - $160,000 / year
+Benefits: Health, dental, vision, 401k, unlimited PTO

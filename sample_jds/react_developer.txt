@@ -1,0 +1,38 @@
+Job Title: Frontend React Developer
+Company: DigitalPulse Agency
+Location: Hybrid / New York, NY
+Employment Type: Full-time
+
+About the Role:
+We are looking for a skilled Frontend React Developer to build intuitive, responsive web
+applications for our diverse portfolio of enterprise clients.
+
+Required Qualifications (Must Have):
+- 2+ years of professional frontend development experience
+- Strong expertise in React.js (functional components, hooks, context API)
+- Proficiency in JavaScript (ES6+) and TypeScript
+- Solid understanding of HTML5, CSS3, and responsive design
+- Experience with RESTful APIs and asynchronous programming
+- Familiarity with version control using Git
+- Knowledge of cross-browser compatibility and performance optimization
+- Experience with component testing using Jest or React Testing Library
+
+Nice to Have:
+- State management with Redux or Zustand
+- GraphQL and Apollo Client
+- Next.js or other React frameworks
+- Node.js / Express for backend work
+- AWS or cloud deployment experience
+- CI/CD pipeline exposure
+- UI/UX design sense and Figma knowledge
+- WebSocket or real-time application experience
+
+Responsibilities:
+- Build reusable React components and front-end libraries
+- Translate designs and wireframes into high-quality code
+- Optimize application performance and bundle size
+- Collaborate closely with UI/UX designers and backend engineers
+- Participate in code reviews and agile ceremonies
+
+Compensation: $95,000 - $130,000 / year
+Benefits: Health, dental, vision, flexible work hours, learning budget

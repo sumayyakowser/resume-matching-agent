@@ -1,0 +1,44 @@
+ALEX JOHNSON
+alex.j@email.com | (555) 246-8135 | github.com/alexjohnson
+Austin, TX
+
+PROFESSIONAL SUMMARY
+Enthusiastic Junior Frontend Developer with 1.5 years of experience building React applications.
+Strong foundation in JavaScript, HTML/CSS, and a passion for creating smooth user experiences.
+Currently expanding skills in TypeScript and exploring backend technologies with Node.js.
+
+TECHNICAL SKILLS
+Frontend: React.js, JavaScript (ES6+), HTML5, CSS3, Bootstrap, Material UI
+State Management: React Context API, Redux (beginner)
+Tools: Git, npm, Webpack, VS Code
+Testing: Basic Jest knowledge
+Backend (learning): Node.js, Express, REST API basics
+Databases: Basic MySQL
+
+WORK EXPERIENCE
+
+Junior Frontend Developer | WebCreative Agency | Feb 2023 - Present (1.5 years)
+- Developed React functional components for client-facing web applications
+- Implemented responsive layouts using CSS Flexbox and Grid
+- Integrated REST APIs using axios and fetch for dynamic content
+- Participated in daily standups, sprint planning, and retrospectives
+- Fixed bugs reported by QA and improved UI load performance by 20%
+- Technologies: React.js, JavaScript, CSS3, HTML5, Bootstrap
+
+Frontend Intern | LocalTech Solutions | Aug 2022 - Jan 2023 (6 months)
+- Built landing pages and marketing websites for local businesses
+- Converted Figma designs to responsive HTML/CSS
+- Learned React.js fundamentals and component-based architecture
+- Technologies: HTML5, CSS3, JavaScript, React basics
+
+EDUCATION
+B.S. Computer Science | UT Austin | 2022
+Relevant coursework: Web Development, Data Structures, Algorithms, Databases
+
+PERSONAL PROJECTS
+TaskManager: React todo app with local storage persistence and filtering.
+WeatherApp: React app consuming OpenWeatherMap API with 5-day forecast.
+Portfolio Website: Personal portfolio built with React and CSS animations.
+
+SOFT SKILLS
+Fast learner, Team collaboration, Attention to detail, Time management, Eagerness to grow

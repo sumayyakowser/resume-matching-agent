@@ -1,0 +1,56 @@
+JOHN DOE
+john.doe@email.com | (555) 123-4567 | linkedin.com/in/johndoe | github.com/johndoe
+San Francisco, CA
+
+PROFESSIONAL SUMMARY
+Senior Python Developer with 5+ years of experience building high-performance backend systems,
+RESTful APIs, and data pipelines. Specialized in Django, FastAPI, and AWS cloud infrastructure.
+Passionate about clean code, test-driven development, and mentoring engineering teams.
+
+TECHNICAL SKILLS
+Languages: Python (Expert), SQL, Bash, JavaScript
+Frameworks: Django, FastAPI, Flask, Celery
+Databases: PostgreSQL, MySQL, Redis, MongoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, CloudWatch), Docker, Kubernetes, Terraform
+Tools: Git, GitHub Actions, Jenkins, pytest, mypy
+APIs: REST, GraphQL, gRPC
+Other: NumPy, Pandas, scikit-learn (basic ML)
+
+WORK EXPERIENCE
+
+Senior Python Developer | CloudTech Inc. | Jan 2022 - Present (2.5 years)
+- Led development of a microservices platform serving 2M+ daily active users
+- Designed FastAPI-based REST APIs with full OpenAPI documentation
+- Optimized PostgreSQL queries reducing average response time by 60%
+- Implemented Redis caching layer cutting database load by 40%
+- Set up Kubernetes cluster on AWS EKS for zero-downtime deployments
+- Mentored 3 junior developers; conducted weekly code reviews
+- Technologies: Python 3.11, FastAPI, PostgreSQL, Redis, AWS EKS, Docker
+
+Python Developer | DataFlow Systems | Jun 2020 - Dec 2021 (1.5 years)
+- Built Django REST framework APIs for an e-commerce platform (200K users)
+- Developed Celery-based async task pipelines processing 500K+ daily jobs
+- Integrated third-party payment APIs (Stripe, PayPal)
+- Implemented comprehensive pytest test suite achieving 95% code coverage
+- Technologies: Python 3.9, Django, Celery, RabbitMQ, PostgreSQL
+
+Junior Python Developer | StartupHub | Aug 2019 - May 2020 (1 year)
+- Developed Python ETL scripts for data extraction and transformation
+- Built RESTful APIs using Flask for internal tooling
+- Wrote automated tests and participated in code reviews
+- Technologies: Python 3.7, Flask, MySQL, pandas
+
+EDUCATION
+B.S. Computer Science | UC Berkeley | 2019
+Relevant coursework: Algorithms, Operating Systems, Database Systems, Software Engineering
+
+CERTIFICATIONS
+- AWS Certified Developer - Associate (2022)
+- AWS Certified Solutions Architect - Associate (2023)
+
+PROJECTS
+ResumeParser (Open Source): NLP-based resume parser using spaCy and transformers. 500+ GitHub stars.
+PgOptimizer: PostgreSQL query analyzer and optimization tool. Used internally at CloudTech.
+
+SOFT SKILLS
+Problem-solving, Technical mentorship, Agile/Scrum, Communication, Code documentation

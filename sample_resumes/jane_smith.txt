@@ -1,0 +1,55 @@
+JANE SMITH
+jane.smith@email.com | (555) 987-6543 | linkedin.com/in/janesmith | github.com/janesmith
+New York, NY
+
+PROFESSIONAL SUMMARY
+Full-Stack Software Engineer with 4 years of experience in React.js and Python.
+Specialized in building modern web applications with responsive frontends and scalable backends.
+Strong advocate for clean architecture, comprehensive testing, and great developer experience.
+
+TECHNICAL SKILLS
+Frontend: React.js, TypeScript, JavaScript (ES6+), Redux, Next.js, HTML5, CSS3, Tailwind CSS
+Backend: Python 3.x, FastAPI, Django REST Framework, Node.js, Express
+Databases: PostgreSQL, MySQL, MongoDB, Redis
+Cloud: AWS (S3, EC2, RDS, Amplify), Vercel, Heroku
+DevOps: Docker, Git, GitHub Actions, CI/CD
+Testing: Jest, React Testing Library, pytest, Cypress
+Other: GraphQL, Apollo Client, pandas, NumPy
+
+WORK EXPERIENCE
+
+Full-Stack Engineer | WebScale Technologies | Mar 2022 - Present (2.3 years)
+- Built React.js SPA with TypeScript for a B2B SaaS dashboard (50K+ monthly users)
+- Developed Redux state management architecture for complex data flows
+- Created FastAPI microservices backend with async SQLAlchemy ORM
+- Integrated GraphQL API using Apollo Client for real-time data fetching
+- Deployed and managed applications on AWS (EC2, S3, RDS)
+- Technologies: React 18, TypeScript, FastAPI, PostgreSQL, AWS, Docker
+
+Python Backend Developer | DataInsight Corp | Jun 2021 - Feb 2022 (9 months)
+- Built Python data processing pipelines using pandas and NumPy
+- Developed RESTful Django APIs serving mobile and web clients
+- Optimized SQL queries for reporting dashboards reducing load time by 45%
+- Wrote pytest unit and integration tests achieving 90%+ code coverage
+- Technologies: Python 3.9, Django, PostgreSQL, pandas, NumPy
+
+Frontend Developer | Creative Studio | Jan 2020 - May 2021 (1.3 years)
+- Built responsive React applications for 10+ client projects
+- Implemented component libraries with Storybook documentation
+- Worked closely with UI/UX designers to implement pixel-perfect designs
+- Technologies: React.js, JavaScript, CSS3, REST APIs
+
+EDUCATION
+B.S. Software Engineering | NYU Tandon | 2019
+Thesis: "Adaptive UI Components with React Hooks"
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner (2022)
+- Meta React Developer Certificate (2021)
+
+PROJECTS
+PortfolioBuilder: React + FastAPI app for creating developer portfolios. 200+ active users.
+DataViz Dashboard: Real-time data visualization using D3.js and WebSockets.
+
+SOFT SKILLS
+Cross-functional collaboration, Agile/Scrum, Technical writing, Problem-solving, Mentoring
